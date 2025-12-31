@@ -1,0 +1,112 @@
+/* RESET TOTAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY - TENGAH SEMPURNA */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+  color: white;
+  text-align: center;
+
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* KONTAINER UMUM */
+.center,
+#halo,
+.textBox,
+.gallery {
+  width: 90%;
+  max-width: 720px;
+}
+
+/* JUDUL BESAR */
+h1 {
+  font-weight: 800;
+  font-size: 46px;
+  letter-spacing: 1px;
+}
+
+/* PASSWORD */
+input {
+  padding: 14px 22px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 25px;
+  padding: 14px 34px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  background: white;
+  color: #ff6f91;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* HALAMAN HALO */
+#halo h1 {
+  animation: fadeIn 2s;
+}
+
+/* FADE OUT HALO */
+.fade {
+  animation: fadeOut 2s forwards;
+}
+
+/* KATA-KATA */
+.textBox p {
+  font-family: 'Playfair Display', serif; /* ← FONT KHUSUS KATA */
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* TOMBOL SELANJUTNYA */
+#next {
+  display: none;
+}
+
+/* GALERI FOTO */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 190px;
+  margin: 10px;
+  border-radius: 18px;
+  opacity: 0;
+  transition: opacity 3s;
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; }
+}

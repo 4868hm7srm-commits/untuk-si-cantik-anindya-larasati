@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kata Kata</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="textBox">
+  <p id="text"></p>
+  <button id="next" onclick="keFoto()">Selanjutnya</button>
+</div>
+
+<script>
+const teks = `Halo sayangku anindya larasati, dek, ga kerasa ya waktu cepat banget berjalan udah 2026 aja, ingat kan tahun lalu kemarin kita ngerayain tahun 2025 bareng bareng? tahun ini juga (2026) kita juga ngerayain ini bareng bareng, banyak banget hal hal yang udah kita lewatin sama sama, kita udah bahagia bareng, seneng bareng, ketawa bareng, dan bahkan kita udah ngerasain sakit bareng bareng, untuk di 2026 ini denis berharap semoga kita masih bersama dan selalu bersama untuk tahun tahun yang akan datang nantinya, denis minta maaf karena sudah pernah sakitin hati kamu ya sayang, tapi denis gapernah sekalipun berniatan untuk nyakitin kamu sedikitpun 🤍, denis sayang banget sama kamu dek, dan denis juga cinta banget sama kamu, sayang dan cintanya denis ke kamu lebih dari apa yang kamu tau 🤍. Semoga kita selalu menyayangin dan mencintain di saat kita senang maupun bahagia ya sayang 🤍.
+
+Iloveyoumorethananything 🤍`;
+
+let i = 0;
+const speed = 40;
+
+function typing(){
+  if(i < teks.length){
+    text.innerHTML += teks.charAt(i);
+    i++;
+    setTimeout(typing, speed);
+  } else {
+    next.style.display = "block";
+  }
+}
+typing();
+
+function keFoto(){
+  window.location.href = "foto.html";
+}
+</script>
+
+</body>
+</html>
